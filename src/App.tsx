@@ -155,11 +155,11 @@ function App() {
               codeLink="https://github.com/Shubham-Jakhar/cozyNest"
             />
             <ProjectCard
-              title="Expense Tracker Application"
-              description="Real time personal finance management tool with responsive reporting features"
-              image="https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&q=80"
-              tags={['NodeJs', 'Chart.js', 'MySQL']}
-              codeLink="#"
+              title="YouTube Clone"
+              description="A YouTube clone with video streaming, and search features."
+              image="download (1).jpg"
+              tags={['React', 'Bootstrap']}
+              codeLink="https://github.com/Shubham-Jakhar/youtube-clone"
             />
           </div>
         </div>
